@@ -3,11 +3,10 @@ import Loading from '../components/Loading'
 import FatalError from './500'
 import Exercises from './Exercises'
 import useFetch from '../hooks/useFetch'
-import url from '../config'
+import url from '../services/config'
 
 const ExercisesContainer = () => {
     const { data, loading, error } = useFetch(`${url}/exercises`)
-
     if(loading)
         return <Loading />
             

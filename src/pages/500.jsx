@@ -1,6 +1,6 @@
 import React from 'react'
 import '../components/styles/Errors.css'
-import FatalErrorImg from '../images/500.png'
+import FatalErrorImg from '../assets/500.png'
 
 const FatalError = () => (
     <div className="text-center">

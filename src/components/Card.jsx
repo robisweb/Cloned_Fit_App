@@ -1,6 +1,6 @@
 import React from 'react'
-import circlesImg from '../images/circles.png'
-import emptyImg from '../images/empty.png'
+import circlesImg from '../assets/circles.png'
+import emptyImg from '../assets/empty.png'
 import './styles/Card.css'
 
 const Card = ({ title, description, img, leftColor, rightColor }) => (

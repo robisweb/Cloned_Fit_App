@@ -3,7 +3,7 @@ import '../components/styles/ExerciseNew.css'
 import Loading from '../components/Loading'
 import FatalError from './500'
 import ExerciseNew from './ExerciseNew'
-import url from '../config'
+import url from '../services/config'
 
 const ExerciseNewContainer = ({history}) => {
     const [ form, setForm ] = useState({title: '',
